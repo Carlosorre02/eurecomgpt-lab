@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-1085360423627.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-512111-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-6e624e",
+    "chat_replies": 3,
+    "instance": "2c4fa5f5",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " a assuress\nWas the bastery. The shall be pent serves\nMay banish'd what it issue",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "484b579d",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
